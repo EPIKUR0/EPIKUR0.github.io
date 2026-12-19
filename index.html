@@ -12,6 +12,12 @@
         youtube na mě zase testuje nějaké experimenty a rozbil mi youtube enchancer od mrfdev :(
         nevím proč si myslí že chci to tabletové UI na desktopu, já mam oči docela dobré a nepotřebuju
         3 obří náhledovky, spokojil bych se klidně s 5 menšíma
+
+        naštěstí je na to docela jednoduchý fix od Claude:
+        ytd-rich-grid-renderer {
+          --ytd-rich-grid-items-per-row: 5 !important;
+          --ytd-rich-grid-item-min-width: 200px !important; /* aby se 5 vešlo i na menším okně */
+        }
     </pre>
 </body>
 </html>
